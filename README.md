@@ -1,3 +1,5 @@
-Not sure what I'm doing.
+I write bugs.  
+Sometimes I remove them too.
 
-Still deploying to production.
+Not sure if it's the right way!
+But it works in production and that's what matters.
